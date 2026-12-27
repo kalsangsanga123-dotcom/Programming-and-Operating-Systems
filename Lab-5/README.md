@@ -4,6 +4,8 @@ These four programs show how to pass values to a function and how to get a value
 
 ## 1. Add two numbers and return the answer
 
+![Returning the sum of 5 and 3](image/img1.lab5.png)
+
 In [add.c](add.c), `main()` passes 5 and 3 to `add()`. The function returns 8. Then `main()` stores it in `result` and prints `Result: 8`.
 
 ## 2. Return a fixed number
