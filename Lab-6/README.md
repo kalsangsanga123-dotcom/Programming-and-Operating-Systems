@@ -12,7 +12,9 @@ The function `calculate_sum()` adds two numbers and prints the child number, the
 
 The parent calls `fork()` three times. Each new child gets a return value of zero, so it runs its own calculation and then exits.
 
-- Child 1 adds 10 + 5 and prints 15.
+![Child 1 adds 10 and 5](image/img2.lab6.png)
+
+Child 1 adds 10 + 5 and prints 15.
 - Child 2 adds 50 + 25 and prints 75.
 - Child 3 adds 100 + 200 and prints 300.
 
