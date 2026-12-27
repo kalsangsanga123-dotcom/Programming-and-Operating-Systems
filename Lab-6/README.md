@@ -15,7 +15,10 @@ The parent calls `fork()` three times. Each new child gets a return value of zer
 ![Child 1 adds 10 and 5](image/img2.lab6.png)
 
 Child 1 adds 10 + 5 and prints 15.
-- Child 2 adds 50 + 25 and prints 75.
+
+![Child 2 adds 50 and 25](image/img3.lab6.png)
+
+Child 2 adds 50 + 25 and prints 75.
 - Child 3 adds 100 + 200 and prints 300.
 
 The answers can appear in a different order each time because the operating system decides when each child runs.
