@@ -2,8 +2,6 @@
 #include <unistd.h>
 #include <sys/wait.h>
 
-// Simplified function: Performs a simple two-number
-// calculation and displays the result
 void calculate_sum(int a, int b, int id) {
     int total = a + b;
     printf("[Child Process %d] Math: %d + %d = %d\n",
