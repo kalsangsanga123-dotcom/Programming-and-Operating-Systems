@@ -10,6 +10,8 @@ In [add.c](add.c), `main()` passes 5 and 3 to `add()`. The function returns 8. T
 
 ## 2. Return a fixed number
 
+![Returning the fixed number 42](image/img2.lab5.png)
+
 In [number.c](number.c), `get_fixed_number()` takes no arguments and always returns 42. The program saves the number in `n` and prints `Got: 42`.
 
 ## 3. Print the sum inside the function
