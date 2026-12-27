@@ -30,7 +30,7 @@ Each `pthread_join()` makes `main()` wait for one thread to finish. Once both fi
 
 ### Compile and run in WSL
 
-Run these commands from the `Lab-8` folder. The first builds the program with thread support. The second runs it.
+Run these commands from the `racecondition` folder. The first builds the program with thread support. The second runs it.
 
 ```bash
 gcc bank.c -o bank -pthread
@@ -79,7 +79,7 @@ Each time through the loop, the thread checks the position, writes its number an
 
 ### 5. Run the program in WSL
 
-From the `Lab-8` folder, compile and run the program with these commands.
+From the `racecondition` folder, compile and run the program with these commands.
 
 ```bash
 gcc logbuffer.c -o logbuffer -pthread
