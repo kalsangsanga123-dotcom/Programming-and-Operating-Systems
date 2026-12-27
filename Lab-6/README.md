@@ -28,6 +28,8 @@ The answers can appear in a different order each time because the operating syst
 
 ## 3. Wait for the children
 
+![The parent waits for all three children](image/img5.lab6.png)
+
 The parent calls `wait(NULL)` three times, once for each child. After all three finish, the parent prints its final message and exits.
 
 ## Run the program
