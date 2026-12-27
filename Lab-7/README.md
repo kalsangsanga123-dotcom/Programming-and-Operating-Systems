@@ -16,7 +16,7 @@ I used `struct PCB` to keep five pieces of information together.
 
 ## 2. Create three records
 
-![Three sample records with IDs 101, 102 and 103](screenshots/img2.lab7.png)
+![Three sample records with IDs 101, 102 and 103](image/img2.lab7.png)
 
 The array `process_table[3]` holds three PCBs. Each row describes one process. For example, process 101 has state `X`, a program counter of `0x4000` and a burst time of 50.
 
