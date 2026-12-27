@@ -22,6 +22,8 @@ In [sum.c](sum.c), `print_sum(5, 3)` prints `Sum is: 8` itself. The word `void` 
 
 ## 4. Print a message without taking arguments
 
+![Printing a message with no arguments](image/img4.lab5.png)
+
 In [un.c](un.c), `print_something(void)` takes no arguments and returns no value. It prints `No arguments and No return!` when `main()` calls it.
 
 ## Run the programs
