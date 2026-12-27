@@ -4,7 +4,7 @@ An operating system keeps a record for each process. This record is called a **P
 
 ## 1. Store information about one process
 
-![The five fields in struct PCB](screenshots/img1.lab7.png)
+![The five fields in struct PCB](image/img1.lab7.png)
 
 I used `struct PCB` to keep five pieces of information together.
 
