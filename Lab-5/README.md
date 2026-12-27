@@ -16,6 +16,8 @@ In [number.c](number.c), `get_fixed_number()` takes no arguments and always retu
 
 ## 3. Print the sum inside the function
 
+![Printing the sum inside print_sum](image/img3.lab5.png)
+
 In [sum.c](sum.c), `print_sum(5, 3)` prints `Sum is: 8` itself. The word `void` before the function name means it returns no value to `main()`.
 
 ## 4. Print a message without taking arguments
