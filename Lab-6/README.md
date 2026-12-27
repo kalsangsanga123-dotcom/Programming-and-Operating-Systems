@@ -4,6 +4,8 @@ In [process_approach.c](process_approach.c), the parent process creates three ch
 
 ## 1. Add two numbers
 
+![The calculate_sum function](image/img1.lab6.png)
+
 The function `calculate_sum()` adds two numbers and prints the child number, the calculation and the answer.
 
 ## 2. Create three children
