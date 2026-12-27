@@ -53,6 +53,4 @@ gcc pcb_table.c -o pcb_table
 ./pcb_table
 ```
 
-![The WSL terminal shows one row each for processes 101, 102 and 103](lab7-output.png)
-
 The program printed all three rows. Process 102 had the shortest burst time (30), and process 103 had the longest (80).
